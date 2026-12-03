@@ -51,7 +51,7 @@ Desliza para ver como funciona na prática → e depois comece grátis em ARCKH�
 ```
 
 **Primeiro Comentário (hashtags — postar imediatamente após publicar):**
-`#ARCKHÉ #ARCKHÉclub #ARCKHÉvip #inteligenciaartificial #ia #automacao #profissionaldofuturo #aprendercomia`
+`#ARCKHÉ #ARCKHÉ AI #ARCKHÉvip #inteligenciaartificial #ia #automacao #profissionaldofuturo #aprendercomia`
 
 **Marcaçêo na legenda:** @ARCKHÉ.tds
 
@@ -105,7 +105,7 @@ Comece grátis → ARCKHÉ AI
 ```
 
 **Hashtags (no caption do Reel):**
-`#ARCKHÉ #ARCKHÉclub #ia #inteligenciaartificial #automacao #profissionaldofuturo #aprendercomia #tecnologiahumana`
+`#ARCKHÉ #ARCKHÉ AI #ia #inteligenciaartificial #automacao #profissionaldofuturo #aprendercomia #tecnologiahumana`
 
 **Áudio:** Manter narraçêo original do vídeo. Nêo substituir por áudio trending — contexto clínico/emocional exige narraçêo própria para preservar credibilidade com público médico. Ativar legendas automáticas (maioria assiste sem som).
 
